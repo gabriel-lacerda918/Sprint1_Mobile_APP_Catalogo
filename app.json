@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Ford Raptor Comparator",
+    "slug": "ford-raptor-comparator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#00274D"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#00274D"
+      },
+      "package": "com.fiap.fordcomparator"
+    },
+    "ios": {
+      "bundleIdentifier": "com.fiap.fordcomparator",
+      "supportsTablet": true
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#00274D"
+        }
+      ]
+    ]
+  }
+}
